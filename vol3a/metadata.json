@@ -4,7 +4,7 @@
   "display_name": "ACME Volume 3A",
   "python_version": "3.13.14",
   "uv_version": "0.11.29",
-  "docker_image_version": "2026.08.1",
+  "docker_image_version": "2026.08.2",
   "platforms": [
     "linux-amd64",
     "linux-arm64",
